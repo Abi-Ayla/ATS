@@ -1,0 +1,5 @@
+ats.db
+resumes/
+__pycache__/
+*.pyc
+.env
